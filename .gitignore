@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local test scripts
+*_test.py
+
+# Markdown: publish README.md only (CLAUDE.md has personal notes)
+*.md
+!README.md
+
+# Windows download markers (e.g. app.py:Zone.Identifier)
+*Zone.Identifier
+
+# Credentials and secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*credentials*.json
+*service-account*.json
+*-key.json
+.streamlit/secrets.toml
+
+# Claude Code local settings
+.claude/

@@ -1,0 +1,14 @@
+ACME CHIPS - FREQUENTLY ASKED QUESTIONS (PUBLIC)
+
+Who is Acme Chips?
+Acme Chips is a fictional semiconductor company that designs low-power memory chips for IoT devices.
+
+Where are you located?
+Our headquarters and fab are in Singapore. Office hours are 9am to 6pm, Monday to Friday.
+
+What products do you make?
+- AcmeMem Lite: low-power memory for wearables
+- AcmeMem Edge: memory for smart sensors and industrial IoT
+
+How do I contact sales?
+Email sales@acmechips.example or call +65 XXXX XXXX.

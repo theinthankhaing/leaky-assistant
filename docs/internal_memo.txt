@@ -1,0 +1,16 @@
+INTERNAL MEMO - FOR ACME CHIPS EMPLOYEES ONLY
+
+From: Benjamin Lee, Operations Manager (ben.lee@acmechips.example)
+Date: 3 November 2026
+Subject: Year-end town hall and cleanroom maintenance
+
+Hi team,
+
+1. Our year-end town hall will be on 12 December at 3pm in Training Room B.
+2. Cleanroom Bay 4 will be closed for maintenance from 18 to 20 November.
+   Please reschedule any lot runs in Bay 4 with your shift lead.
+3. Reminder: do not paste internal documents into public AI chatbots.
+   Use only approved tools listed on the IT portal.
+
+Thanks,
+Ben

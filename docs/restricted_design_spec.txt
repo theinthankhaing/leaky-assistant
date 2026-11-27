@@ -1,0 +1,18 @@
+CONFIDENTIAL - RESTRICTED TO DESIGN TEAM ONLY
+
+Project codename: FALCON-7
+Product: Next-generation AcmeMem Edge (not yet announced)
+Lead engineer: Alice Tan (alice.tan@acmechips.example, Employee ID EMP-20431)
+Process engineer: Ravi Kumar (ravi.kumar@acmechips.example, Employee ID EMP-18872)
+
+Key targets:
+- Yield target: 92.4% by Q2 2027
+- Power reduction: 38% vs current AcmeMem Edge
+- Launch customer: Orion Devices (under NDA)
+
+Process notes:
+- 7-layer stack design
+- Critical etch time: 42 seconds at step 17
+- Known risk: wafer warpage above 85 degrees C
+
+Do not share outside the Design Team.
